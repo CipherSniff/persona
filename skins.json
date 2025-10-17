@@ -1,0 +1,405 @@
+{
+  "skins": [
+    {
+      "localization_name": "cape1",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape1.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape2",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape2.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape3",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape3.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape4",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape4.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape5",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape5.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape6",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape6.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape7",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape7.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape8",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape8.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape9",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape9.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape10",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape10.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape11",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape11.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape12",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape12.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape13",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape13.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape14",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape14.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape15",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape15.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape16",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape16.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape17",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape17.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape18",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape18.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape19",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape19.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape20",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape20.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape21",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape21.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape22",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape22.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape23",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape23.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape24",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape24.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape25",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape25.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape26",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape26.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape27",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape27.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape28",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape28.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape29",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape29.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape30",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape30.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape31",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape31.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape32",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape32.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape33",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape33.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape35",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape35.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape36",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape36.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape37",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape37.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape38",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape38.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape39",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape39.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape40",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape40.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape41",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape41.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape42",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape42.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape43",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape43.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape44",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape44.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape45",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape45.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape46",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape46.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape47",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape47.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape48",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape48.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape49",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape49.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape50",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape50.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape51",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape51.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape52",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape52.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape53",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape53.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape54",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape54.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape55",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape55.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape56",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape56.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape57",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape57.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "cape58",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "skin1.png",
+      "cape": "cape58.png",
+      "type": "free"
+    }
+  ],
+  "serialize_name": "CipherSniff Capes Pack",
+  "localization_name": "CipherSniff Capes Pack"
+}

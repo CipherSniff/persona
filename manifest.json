@@ -1,0 +1,45 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "CipherSniff Capes Pack",
+    "description": "CipherSniff Capes Pack",
+    "uuid": "1c5a60a9-9010-467c-1de3-d5426dd9a92e",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      17,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "7fa61507-f772-7ed5-e012-b7190148871a",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "description": "CipherSniff Capes Pack",
+      "type": "client_data",
+      "uuid": "f8d1a084-8e62-02c1-6619-f2e30b814456",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "CipherSniff"
+    ],
+    "url": "guns.lol/ciphersniff"
+  }
+}
